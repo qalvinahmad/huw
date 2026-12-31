@@ -8,6 +8,8 @@ Keep track of where you applied and how far each application got. No account; yo
 
 [Watch the video](assets/promo.mp4)
 
+**[Live demo](https://hubwork-nine.vercel.app/)**
+
 ## Features
 
 - Applications and internships with a status history
@@ -31,6 +33,11 @@ Screens are from the web version. Applications shown are sample data.
 ## Built with
 
 Flutter and Dart.
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Source
 
